@@ -234,7 +234,7 @@ const Room = ({ scheduleData }: RoomProps) => {
                   ตารางเรียน
                 </h1>
                 <p className="subtitle" style={{ color: color.t2 }}>
-                  ภาคเรียนที่ 1/2569
+                  ภาคเรียนที่ 2/2569
                 </p>
               </div>
             </div>
