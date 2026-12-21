@@ -236,14 +236,6 @@ export const ExamSchedulePage: FC<{
 
         <div className="grid grid-cols-2 gap-4">
           <ScreenSizeButton
-            screenSizeID="ipad"
-            title="iPad (3:4)"
-            imgSrc="/assets/images/placeholder/ipad.png"
-            darkMode={darkMode}
-            setScreenSize={setScreenSize}
-            style={genBGButton("screenSize", "ipad")}
-          />
-          <ScreenSizeButton
             screenSizeID="iphoneX"
             title="iPhone X (19.5:9)"
             imgSrc="/assets/images/placeholder/iphonex.png"
@@ -259,14 +251,24 @@ export const ExamSchedulePage: FC<{
             setScreenSize={setScreenSize}
             style={genBGButton("screenSize", "iphone8")}
           />
-          <ScreenSizeButton
-            screenSizeID="huawei"
-            title="Huawei (19.5:9, centered)"
-            imgSrc="/assets/images/placeholder/huawei.png"
-            darkMode={darkMode}
-            setScreenSize={setScreenSize}
-            style={genBGButton("screenSize", "huawei")}
-          />
+          <div className="col-span-2 justify-self-center">
+            <ScreenSizeButton
+              screenSizeID="ipad"
+              title="iPad (3:4)"
+              imgSrc="/assets/images/placeholder/ipad.png"
+              darkMode={darkMode}
+              setScreenSize={setScreenSize}
+              style={genBGButton("screenSize", "ipad")}
+            />
+            {/*<ScreenSizeButton*/}
+            {/*  screenSizeID="huawei"*/}
+            {/*  title="Huawei (19.5:9, centered)"*/}
+            {/*  imgSrc="/assets/images/placeholder/huawei.png"*/}
+            {/*  darkMode={darkMode}*/}
+            {/*  setScreenSize={setScreenSize}*/}
+            {/*  style={genBGButton("screenSize", "huawei")}*/}
+            {/*/>*/}
+          </div>
         </div>
       </section>
 
