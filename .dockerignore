@@ -1,0 +1,16 @@
+# Version control
+.git
+
+# Dependencies and build output (reinstalled and rebuilt inside the image)
+node_modules
+.next
+out
+tsconfig.tsbuildinfo
+
+# Local-only files
+.env*.local
+.idea
+.vscode
+.DS_Store
+docs
+*.log
