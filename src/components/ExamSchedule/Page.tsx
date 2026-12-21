@@ -74,9 +74,9 @@ export const ExamSchedulePage: FC<{
     <div>
       <header>
         <h1 className={`mb-1 text-xl font-medium ${primaryTextColor} sm:text-2xl`}>
-          ตารางสอบปลายภาค &#40;FINAL&#41;
+          ตารางสอบกลางภาค &#40;SUMMATIVE&#41;
           <br />
-          ภาคเรียนที่ 1 ปีการศึกษา 2569
+          ภาคเรียนที่ 2 ปีการศึกษา 2569
         </h1>
         <p className={`mt-3 text-sm leading-5 ${secondaryTextColor}`}>เลือกแบบที่ต้องการแล้วกด Download เลย !</p>
       </header>
@@ -236,14 +236,6 @@ export const ExamSchedulePage: FC<{
 
         <div className="grid grid-cols-2 gap-4">
           <ScreenSizeButton
-            screenSizeID="ipad"
-            title="iPad (3:4)"
-            imgSrc="/assets/images/placeholder/ipad.png"
-            darkMode={darkMode}
-            setScreenSize={setScreenSize}
-            style={genBGButton("screenSize", "ipad")}
-          />
-          <ScreenSizeButton
             screenSizeID="iphoneX"
             title="iPhone X (19.5:9)"
             imgSrc="/assets/images/placeholder/iphonex.png"
@@ -259,14 +251,24 @@ export const ExamSchedulePage: FC<{
             setScreenSize={setScreenSize}
             style={genBGButton("screenSize", "iphone8")}
           />
-          <ScreenSizeButton
-            screenSizeID="huawei"
-            title="Huawei (19.5:9, centered)"
-            imgSrc="/assets/images/placeholder/huawei.png"
-            darkMode={darkMode}
-            setScreenSize={setScreenSize}
-            style={genBGButton("screenSize", "huawei")}
-          />
+          <div className="col-span-2 justify-self-center">
+            <ScreenSizeButton
+              screenSizeID="ipad"
+              title="iPad (3:4)"
+              imgSrc="/assets/images/placeholder/ipad.png"
+              darkMode={darkMode}
+              setScreenSize={setScreenSize}
+              style={genBGButton("screenSize", "ipad")}
+            />
+            {/*<ScreenSizeButton*/}
+            {/*  screenSizeID="huawei"*/}
+            {/*  title="Huawei (19.5:9, centered)"*/}
+            {/*  imgSrc="/assets/images/placeholder/huawei.png"*/}
+            {/*  darkMode={darkMode}*/}
+            {/*  setScreenSize={setScreenSize}*/}
+            {/*  style={genBGButton("screenSize", "huawei")}*/}
+            {/*/>*/}
+          </div>
         </div>
       </section>
 
@@ -300,7 +302,7 @@ export const ExamSchedulePage: FC<{
 
       <section className="mt-10 space-y-2">
         <h2 className={`text-center text-xl font-medium ${secondaryTextColor} sm:text-2xl`}>Preview</h2>
-        <ExamPreview imgSrc={`/assets/images/exam/Final-1-2569/preview/M${level}/${screenSize}/${program}.jpg`} />
+        <ExamPreview imgSrc={`/assets/images/exam/Summative-2-2569/preview/M${level}/${screenSize}/${program}.jpg`} />
       </section>
 
       <Downloadbutton
